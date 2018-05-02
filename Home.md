@@ -21,4 +21,3 @@ cmake .. -DSUPPORT_HIP=ON
 # Build
 make
 ```
-For detailed instructions to build rocALUTION library and examples, see [Build rocALUTION library and examples](Build).
