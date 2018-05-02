@@ -11,7 +11,7 @@ cd rocALUTION; mkdir build; cd build
 
 # Configure rocALUTION
 # Build options:
-#   SUPPORT_HIP    - build rocALUTION with [HIP][] support (ON)
+#   SUPPORT_HIP    - build rocALUTION with [HIP](https://github.com/GPUOpen-ProfessionalCompute-Tools/HIP/) support (ON)
 #   SUPPORT_OMP    - build rocALUTION with [OpenMP][] support (ON)
 #   SUPPORT_MPI    - build rocALUTION with [MPI][] (multi-node) support (OFF)
 #   BUILD_SHARED   - build rocALUTION as shared library (ON, recommended)
