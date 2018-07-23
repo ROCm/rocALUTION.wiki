@@ -5,4 +5,4 @@
 3. For instructions on how to run/use the client code, see [Running](Running).
 
 ## Functionality
-rocALUTION exports the following [functions](exported-functions) at this time.
+rocALUTION exports the following [functions](functionality-table) at this time.
