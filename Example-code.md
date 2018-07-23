@@ -103,3 +103,10 @@ To compile `rocalution_cg_example.cpp`, a standard C++ compiler can be used (e.g
 ```
 g++ -O3 -o rocalution_cg_example rocalution_cg_example.cpp -I/opt/rocm/include -L/opt/rocm/lib -lrocalution
 ```
+
+#### Running rocALUTION example
+The compiled `rocalution_cg_example` can be executed by
+```
+./rocalution_cg_example <matrix.mtx>
+```
+where matrix.mtx is a matrix in [Matrix-Market format](https://math.nist.gov/MatrixMarket/formats.html). Different matrices can be obtained from e.g. [SuiteSparse Matrix Collection](https://sparse.tamu.edu/).
