@@ -4,7 +4,7 @@
 
 ### Backend
 | Function name | Comment |
-| --- |
+| --- | --- |
 | init_rocalution | Initialize rocALUTION platform |
 | stop_rocalution | Stop rocALUTION platform |
 | info_rocalution | Print rocALUTION platform information |
