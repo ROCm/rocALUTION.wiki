@@ -74,14 +74,14 @@ All matrix conversions are performed via the CSR format (either as a source or a
 | --- | --- | --- |
 | Jacobi - Building | Yes | Yes |
 | Jacobi - Solving | Yes | Yes |
-| MultiColoredILU(0,1) - Building | Yes | No |
+| MultiColoredILU(0,1) - Building | Yes | Yes |
 | MultiColoredILU(0,1) - Solving | Yes | Yes |
 | MultiColoredILU(>0, >1) - Building | Yes | No |
 | MultiColoredILU(>0, >1) - Solving | Yes | Yes |
 | MultiElimination(I)LU - Building | Yes | No |
 | MultiElimination(I)LU - Solving | Yes | Yes |
-| ILU(0) - Building | Yes | No |
-| ILU(0) - Solving | Yes | No |
+| ILU(0) - Building | Yes | Yes |
+| ILU(0) - Solving | Yes | Yes |
 | ILU(>0) - Building | Yes | No |
 | ILU(>0) - Solving | Yes | No |
 | ILUT - Building | Yes | No |
