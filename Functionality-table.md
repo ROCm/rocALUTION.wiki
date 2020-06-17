@@ -25,7 +25,7 @@
 | DIA | Yes | Yes |
 | HYB | Yes | Yes |
 | DENSE | Yes | Yes |
-| BCSR | No | No |
+| BCSR | Yes | Yes |
 
 All matrix conversions are performed via the CSR format (either as a source or a destination - e.g. DIA cannot be directly converted to ELL).
 
@@ -187,11 +187,11 @@ All matrix operations (except SpMV) require a CSR matrix. Note that if the input
 | MultiColoring | Create multi-coloring decomposition of the matrix | Yes | No |
 | MaximalIndependentSet | Create maximal independent set decomposition of the matrix | Yes | No |
 | ZeroBlockPermutation | Create permutation where zero diagonal entries are mapped to the last block | Yes | No |
-| ILU0Factorize | Create ILU(0) factorization | Yes | No |
+| ILU0Factorize | Create ILU(0) factorization | Yes | Yes |
 | LUFactorize | Create LU factorization | Yes | No |
 | ILUTFactorize | Create ILU(t,m) factorization | Yes | No |
 | ILUpFactorize | Create ILU(p) factorization | Yes | No |
-| ICFactorize | Create IC factorization | Yes | No |
+| ICFactorize | Create IC factorization | Yes | Yes |
 | QRDecompose | Create QR decomposition | Yes | No |
 | ReadFileMTX | Read matrix from matrix market file | Yes | No |
 | WriteFileMTX | Write matrix to matrix market file | Yes | No |
@@ -206,24 +206,24 @@ All matrix operations (except SpMV) require a CSR matrix. Note that if the input
 | CopyFromCOO | Copy (import) COO matrix | Yes | Yes |
 | CopyToCOO | Copy (export) COO matrix | Yes | Yes |
 | CopyFromHostCSR | Allocate and copy (import) a CSR matrix from host | Yes | No |
-| ConvertToCSR | Convert a matrix to CSR format | Yes | No |
+| ConvertToCSR | Convert a matrix to CSR format | Yes | Yes |
 | ConvertToMCSR | Convert a matrix to MCSR format | Yes | No |
-| ConvertToBCSR | Convert a matrix to BCSR format | Yes | No |
+| ConvertToBCSR | Convert a matrix to BCSR format | Yes | Yes |
 | ConvertToCOO | Convert a matrix to COO format | Yes | Yes |
 | ConvertToELL | Convert a matrix to ELL format | Yes | Yes |
 | ConvertToDIA | Convert a matrix to DIA format | Yes | Yes |
 | ConvertToHYB | Convert a matrix to HYB format | Yes | Yes |
-| ConvertToDENSE | Convert a matrix to DENSE format | Yes | No |
+| ConvertToDENSE | Convert a matrix to DENSE format | Yes | Yes |
 | ConvertTo | Convert a matrix | Yes | |
 | SymbolicPower | Perform symbolic power computation (structure only) | Yes | No |
-| MatrixAdd | Matrix addition | Yes | No |
-| MatrixMult | Multiply two matrices | Yes | No |
+| MatrixAdd | Matrix addition | Yes | Yes |
+| MatrixMult | Multiply two matrices | Yes | Yes |
 | DiagonalMatrixMult | Multiply matrix with diagonal matrix (stored in LocalVector) | Yes | Yes |
 | DiagonalMatrixMultL | Multiply matrix with diagonal matrix (stored in LocalVector) from left | Yes | Yes |
 | DiagonalMatrixMultR | Multiply matrix with diagonal matrix (stored in LocalVector) from right | Yes | Yes |
 | Gershgorin | Compute the spectrum approximation with Gershgorin circles theorem | Yes | No |
 | Compress | Delete all entries where ```abs(a_ij) <= drop_off``` | Yes | Yes |
-| Transpose | Transpose the matrix | Yes | No |
+| Transpose | Transpose the matrix | Yes | Yes |
 | Sort | Sort the matrix indices | Yes | No |
 | Key | Compute a unique matrix key | Yes | No |
 | ReplaceColumnVector | Replace a column vector of a matrix | Yes | No |
