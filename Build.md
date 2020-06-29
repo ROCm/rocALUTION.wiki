@@ -121,24 +121,12 @@ Once dependencies are available on the system, it is possible to configure the c
 * `-DCMAKE_PREFIX_PATH="<semicolon separated paths>"`
 ```bash
 # Default install location is in /opt/rocm, use -DCMAKE_INSTALL_PREFIX=<path> to specify other
-CXX=/opt/rocm/bin/hcc cmake -DBUILD_CLIENTS_TESTS=ON -DBUILD_CLIENTS_BENCHMARKS=ON -DBUILD_CLIENTS_SAMPLES=ON [ROCALUTION_SOURCE]
+CXX=/opt/rocm/bin/hipcc cmake -DBUILD_CLIENTS_TESTS=ON -DBUILD_CLIENTS_BENCHMARKS=ON -DBUILD_CLIENTS_SAMPLES=ON [ROCALUTION_SOURCE]
 make -j$(nproc)
 sudo make install   # sudo required if installing into system directory such as /opt/rocm
 ```
 
 ## Common build problems
-
-* **Issue:** HIP (/opt/rocm/hip) was built using hcc 1.0.xxx-xxx-xxx-xxx, but you are using /opt/rocm/hcc/hcc with version 1.0.yyy-yyy-yyy-yyy from hipcc (version mismatch). Please rebuild HIP including cmake or update HCC_HOME variable.
-
-  **Solution:** Download HIP from github and use hcc to [build from source](https://github.com/ROCm-Developer-Tools/HIP/blob/master/INSTALL.md) and then use the built HIP instead of /opt/rocm/hip one or singly overwrite the newly built HIP to this location.
-
-* **Issue:** For Carrizo - HCC RUNTIME ERROR: Fail to find compatible kernel
-
-  **Solution:** Add the following to the cmake command when configuring: -DCMAKE_CXX_FLAGS="--amdgpu-target=gfx801"
-
-* **Issue:** For MI25 (Vega10 Server) - HCC RUNTIME ERROR: Fail to find compatible kernel
-
-  **Solution:** ```export HCC_AMDGPU_TARGET=gfx900```
 
 * **Issue:**
   Could not find a package configuration file provided by "hipBLAS" with any of
